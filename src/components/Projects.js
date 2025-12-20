@@ -3,6 +3,12 @@ import ProjectCard from './ProjectCard';
 // This is your content database. Add/Edit projects here.
 const projectData = [
   {
+    title: "FastTalk - Real-time Speech AI",
+    description: "A high-performance speech-to-speech pipeline (STT -> LLM -> TTS) built for real-time interaction. Currently leading the TTS module development, integrating and benchmarking open-source tools like Orpheus, Piper, and Kokoro to achieve sub-second latency.",
+    techStack: ["Python", "Kokoro / Piper", "LLMs", "Real-time Processing"],
+    githubLink: "https://github.com/yourusername/fasttalk", // Update this!
+  },
+  {
     title: "InsightCV - AI Resume Reviewer",
     description: "A fully local resume analysis tool. It extracts text from PDF/DOCX and uses a local LLaMA 3.2 model via Ollama to provide intelligent feedback offline, ensuring total data privacy.",
     techStack: ["Python", "Streamlit", "LLaMA 3.2", "Ollama", "PyMuPDF"],

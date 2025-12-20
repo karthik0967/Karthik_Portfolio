@@ -32,12 +32,22 @@ export default function Hero() {
               >
                 View Projects
               </Link>
-              <Link
-                href="#contact"
+              <a
+                href="/resume.pdf" // Points to public/resume.pdf
+                download="Karthik_Ravi_Resume.pdf" // The name the user sees when saving
                 className="inline-flex justify-center items-center px-6 py-3 border border-gray-300 text-base font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 transition"
               >
-                Contact Me
-              </Link>
+                {/* Download Icon */}
+                <svg 
+                  className="w-5 h-5 mr-2 -ml-1 text-gray-500" 
+                  fill="none" 
+                  stroke="currentColor" 
+                  viewBox="0 0 24 24"
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+                Download Resume
+              </a>
             </div>
           </div>
 
